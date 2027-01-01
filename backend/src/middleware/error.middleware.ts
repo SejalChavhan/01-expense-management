@@ -5,7 +5,7 @@ import {
 } from "express";
 
 import { ZodError } from "zod";
-import { AppError } from "../utils/AppError";
+import { AppError } from "../shared/errors/AppError";
 
 export const errorHandler = (
   err: unknown,

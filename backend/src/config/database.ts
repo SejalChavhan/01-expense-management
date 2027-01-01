@@ -1,9 +1,5 @@
 import mongoose from "mongoose";
 
-declare const process: {
-  env: Record<string, string | undefined>;
-};
-
 export const connectDB = async (): Promise<void> => {
   const uri = process.env.MONGODB_URI;
 
@@ -12,6 +8,5 @@ export const connectDB = async (): Promise<void> => {
   }
 
   await mongoose.connect(uri);
-
   console.log("MongoDB connected successfully");
 };
